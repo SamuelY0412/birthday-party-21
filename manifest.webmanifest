@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "21 岁生日派对",
+  "short_name": "生日派对",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "theme_color": "#201719",
+  "background_color": "#1b1416",
+  "icons": [
+    {"src":"icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+  ]
+}
